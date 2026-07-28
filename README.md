@@ -184,19 +184,6 @@ Todas as respostas, com consulta SQL, tabela e gráfico, estão em
   `valor_total` da viagem seja somado várias vezes (uma para cada pagamento
   relacionado) — um erro clássico de *fan-out* em `JOIN` + `SUM`.
 
-## 8. Possíveis melhorias futuras
-
-- Adicionar testes automatizados (`pytest`) para as funções de conversão de
-  data e valor.
-- Orquestrar o pipeline com Airflow ou um agendador simples (`cron`), em vez
-  de execução manual dos 3 scripts.
-- Adicionar um `Dockerfile` + `docker-compose.yml` com PostgreSQL, para
-  eliminar a etapa de instalação manual do banco.
-- Expandir a camada Gold com mais tabelas agregadas (ex.: por mês, por tipo
-  de transporte) para dashboards mais completos.
-- Trocar os `print()` de acompanhamento por `logging`, com níveis
-  (INFO/WARNING/ERROR) e log em arquivo.
-
 ---
 
 *Projeto desenvolvido como atividade avaliativa. Dados públicos, fonte:
